@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>__TITLE__</title>
+<style>
+html,body{margin:0;height:100%;background:#05060a;overflow:hidden;color:#d9cfba;font-family:Georgia,"Palatino Linotype","Book Antiqua",serif}
+#gl{position:absolute;inset:0;display:block;cursor:grab}
+#gl:active{cursor:grabbing}
+#ui{position:absolute;inset:0;pointer-events:none;user-select:none;-webkit-user-select:none;font-size:16px}
+#ui *{box-sizing:border-box}
+.pe{pointer-events:auto}
+#top{position:absolute;left:0;right:0;top:0;height:2.7em;display:flex;align-items:center;gap:1em;padding:0 1em;background:linear-gradient(#07080ce6,#07080c99 70%,#07080c00);text-shadow:0 1px 2px #000}
+#stg{font-size:.96em;letter-spacing:.16em;white-space:nowrap}
+#stg b{color:#f0d9a8;font-weight:normal}
+.sp{flex:1}
+.btn{font-family:Georgia,serif;font-size:.72em;letter-spacing:.12em;color:#cfc3a8;background:#14151acc;border:1px solid #5a4d36;padding:.34em .72em;cursor:pointer;white-space:nowrap;border-radius:1px;transition:all .15s}
+.btn:hover{border-color:#c9a45a;color:#f3e6c6}
+.btn.on{background:#3a2c14cc;border-color:#d0a85a;color:#ffe9b8}
+.seg{display:flex}.seg .btn{border-left-width:0}.seg .btn:first-child{border-left-width:1px}
+#boss{position:absolute;left:50%;top:3.1em;transform:translateX(-50%);width:min(30em,56vw);text-align:center;display:none}
+#boss .t{font-size:1.02em;letter-spacing:.32em;color:#e9d3b0;text-shadow:0 1px 3px #000,0 0 .8em #000}
+#boss .b{height:.45em;background:#000b;border:1px solid #6a4a3a;margin-top:.3em}
+#boss .b i{display:block;height:100%;background:linear-gradient(#c0553a,#7a2418);width:100%;transition:width .35s}
+#bot{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;justify-content:center;gap:.65em;padding:.6em .8em .75em;background:linear-gradient(#07080c00,#07080cb0 55%,#07080ce6)}
+#hint{position:absolute;left:1em;bottom:.8em;font-family:"Segoe UI",sans-serif;font-size:.66em;letter-spacing:.12em;color:#8f8672;text-shadow:0 1px 2px #000}
+</style>
+</head>
+<body>
+<canvas id="gl"></canvas>
+<div id="ui">
+  <div id="top" class="pe">
+    <div id="stg">__STAGE__</div>
+    <div class="sp"></div>
+    <div class="seg" id="camSeg"></div>
+  </div>
+  <div id="boss"><div class="t" id="bossTitle"></div><div class="b"><i id="bossHp"></i></div></div>
+  <div id="bot" class="pe"></div>
+  <div id="hint">DRAG: ORBIT &middot; SCROLL: ZOOM</div>
+</div>
+<!--THREE_JS-->
+<!--ENGINE_JS-->
+<!--SCENE_JS-->
+</body>
+</html>
